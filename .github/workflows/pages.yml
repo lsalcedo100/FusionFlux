@@ -58,6 +58,7 @@ jobs:
         run: |
           mkdir -p _site
           cp site/index.html _site/index.html
+          cp site/google253d45e255005e75.html _site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
